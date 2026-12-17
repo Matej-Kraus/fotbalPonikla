@@ -1,0 +1,4 @@
+Poslední kontrola tabulky: 17.12.2026
+Tabulka se nezměnila (mezi sezónami je to normální).
+Tento soubor jen drží repozitář aktivní, aby GitHub nevypnul
+naplánovaný týdenní běh po 60 dnech bez aktivity.
